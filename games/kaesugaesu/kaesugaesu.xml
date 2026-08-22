@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="KaesuGaesu Playdate" version="1.0" />
+    <binary path="obj/kaesugaesu.vbin" />
+    <textures>
+        <texture path="obj/images/base.vtex" />
+        <texture path="obj/images/board.vtex" />
+        <texture path="obj/images/select.vtex" />
+        <texture path="obj/images/cursor.vtex" />
+        <texture path="obj/images/clear.vtex" />
+        <texture path="obj/images/logo.vtex" />
+        <texture path="obj/images/level.vtex" />
+        <texture path="obj/images/back00.vtex" />
+        <texture path="obj/images/back01.vtex" />
+        <texture path="obj/images/back02.vtex" />
+        <texture path="obj/images/back03.vtex" />
+        <texture path="obj/images/back04.vtex" />
+        <texture path="obj/images/back05.vtex" />
+        <texture path="obj/images/back06.vtex" />
+        <texture path="obj/images/back07.vtex" />
+        <texture path="obj/images/back08.vtex" />
+        <texture path="obj/images/back09.vtex" />
+        <texture path="obj/images/back10.vtex" />
+        <texture path="obj/images/back11.vtex" />
+        <texture path="obj/images/back12.vtex" />
+        <texture path="obj/images/back13.vtex" />
+        <texture path="obj/images/back14.vtex" />
+        <texture path="obj/images/back15.vtex" />
+        <texture path="obj/images/back16.vtex" />
+        <texture path="obj/images/back17.vtex" />
+        <texture path="obj/images/back18.vtex" />
+        <texture path="obj/images/back19.vtex" />
+        <texture path="obj/images/back20.vtex" />
+        <texture path="obj/images/back21.vtex" />
+        <texture path="obj/images/back22.vtex" />
+        <texture path="obj/images/back23.vtex" />
+        <texture path="obj/images/back24.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/bgm_menu_adpcm.vsnd" />
+        <sound path="obj/sounds/bgm_game_adpcm.vsnd" />
+        <sound path="obj/sounds/se_click_adpcm.vsnd" />
+        <sound path="obj/sounds/se_forward_adpcm.vsnd" />
+        <sound path="obj/sounds/se_back_adpcm.vsnd" />
+        <sound path="obj/sounds/se_stop_adpcm.vsnd" />
+        <sound path="obj/sounds/se_clear_adpcm.vsnd" />
+    </sounds>
+</rom-definition>

@@ -1,0 +1,268 @@
+// Converted from the real, unmodified Playdate_Api_SDL2 srcgame_YouCannotGoBack/patterns.h:
+// - 0b-prefixed binary literals aren't accepted by this dialect's lexer
+//   ("bad floating point literal") - converted to hex, same numeric value.
+// - "static" doesn't exist as a storage class in this dialect at all
+//   (VIRCON32_C_DIALECT.md / CLAUDE.md's own "no static keyword" finding) -
+//   dropped; these arrays are still real, program-lifetime data (this
+//   dialect has no local/global distinction risk here since nothing ever
+//   mutates them).
+// - LCDPattern here is `typedef int[16]` (this shim's pd_api_core.h), not
+//   the real API's `uint8_t[16]` - the same byte VALUES still fit fine as
+//   plain int words.
+#ifndef YCGB_PATTERNS_H_INCLUDED
+#define YCGB_PATTERNS_H_INCLUDED
+
+LCDPattern kColorChekerboard = {0xaa, 0x55, 0xaa, 0x55, 0xaa, 0x55, 0xaa, 0x55, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff};
+
+#define FADE_LEVELS 8
+#define PATTERNS 3
+
+LCDPattern[FADE_LEVELS] kPattern0 = {
+    {0,0,0,0,0,0,0,0,
+      0x80, // 0
+      0x40,
+      0x20,
+      0x10,
+      0x8,
+      0x4,
+      0x2,
+      0x1,
+    },
+    {0,0,0,0,0,0,0,0,
+      0x88, // 1
+      0x44,
+      0x22,
+      0x11,
+      0x88,
+      0x44,
+      0x22,
+      0x11,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xa8, // 2
+      0x54,
+      0x2a,
+      0x15,
+      0x8a,
+      0x45,
+      0xa2,
+      0x51,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xaa, // 3
+      0x55,
+      0xaa,
+      0x55,
+      0xaa,
+      0x55,
+      0xaa,
+      0x55,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xab, // 4
+      0xd5,
+      0xea,
+      0x75,
+      0xba,
+      0x5d,
+      0xae,
+      0x57,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xeb, // 5
+      0xf5,
+      0xfa,
+      0x7d,
+      0xbe,
+      0x5f,
+      0xaf,
+      0xd7,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xfb, // 6
+      0xfd,
+      0xfe,
+      0x7f,
+      0xbf,
+      0xdf,
+      0xef,
+      0xf7,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 7
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+    },
+  };
+
+LCDPattern[FADE_LEVELS] kPattern1 = {
+    {0,0,0,0,0,0,0,0,
+      0x80, // 0
+      0x80,
+      0x80,
+      0x80,
+      0x80,
+      0x80,
+      0x80,
+      0x80,
+    },
+    {0,0,0,0,0,0,0,0,
+      0x88, // 1
+      0x88,
+      0x88,
+      0x88,
+      0x88,
+      0x88,
+      0x88,
+      0x88,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xa8, // 2
+      0xa8,
+      0xa8,
+      0xa8,
+      0xa8,
+      0xa8,
+      0xa8,
+      0xa8,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xaa, // 3
+      0xaa,
+      0xaa,
+      0xaa,
+      0xaa,
+      0xaa,
+      0xaa,
+      0xaa,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xea, // 4
+      0xea,
+      0xea,
+      0xea,
+      0xea,
+      0xea,
+      0xea,
+      0xea,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xee, // 5
+      0xee,
+      0xee,
+      0xee,
+      0xee,
+      0xee,
+      0xee,
+      0xee,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xfe, // 6
+      0xfe,
+      0xfe,
+      0xfe,
+      0xfe,
+      0xfe,
+      0xfe,
+      0xfe,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 7
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+    },
+  };
+
+  LCDPattern[FADE_LEVELS] kPattern2 = {
+    {0,0,0,0,0,0,0,0,
+      0xff, // 0
+      0x0,
+      0x0,
+      0x0,
+      0x0,
+      0x0,
+      0x0,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 1
+      0x0,
+      0x0,
+      0x0,
+      0xff,
+      0x0,
+      0x0,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 2
+      0x0,
+      0xff,
+      0x0,
+      0xff,
+      0x0,
+      0x0,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 3
+      0x0,
+      0xff,
+      0x0,
+      0xff,
+      0x0,
+      0xff,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 4
+      0xff,
+      0xff,
+      0x0,
+      0xff,
+      0x0,
+      0xff,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 4
+      0xff,
+      0xff,
+      0x0,
+      0xff,
+      0xff,
+      0xff,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 6
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0x0,
+    },
+    {0,0,0,0,0,0,0,0,
+      0xff, // 7
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+      0xff,
+    },
+  };
+#endif

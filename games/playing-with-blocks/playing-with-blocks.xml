@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Playing With Blocks Playdate" version="1.0" />
+    <binary path="obj/playing-with-blocks.vbin" />
+    <textures>
+        <texture path="obj/images/title.vtex" />
+        <texture path="obj/images/background.vtex" />
+        <texture path="obj/images/column.vtex" />
+        <texture path="obj/images/blocks_chessboard.vtex" />
+        <texture path="obj/images/blocks_eye.vtex" />
+        <texture path="obj/images/blocks_box.vtex" />
+        <texture path="obj/images/blocks_target-closed.vtex" />
+        <texture path="obj/images/blocks_target-open.vtex" />
+        <texture path="obj/images/blocks_tracks.vtex" />
+        <texture path="obj/images/blocks_tracks-reversed.vtex" />
+        <texture path="obj/images/game-over_1.vtex" />
+        <texture path="obj/images/game-over_2.vtex" />
+        <texture path="obj/images/game-over_3.vtex" />
+        <texture path="obj/images/game-over_4.vtex" />
+        <texture path="obj/fonts/PublicPixel-8pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-9pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-10pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-11pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-12pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-14pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-16pt.vtex" />
+        <texture path="obj/fonts/PublicPixel-18pt.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/8-bit_kick14.vsnd" />
+        <sound path="obj/sounds/8-bit_perc.vsnd" />
+        <sound path="obj/sounds/8-bit_whoop.vsnd" />
+        <sound path="obj/sounds/its-raining-pixels.vsnd" />
+    </sounds>
+</rom-definition>

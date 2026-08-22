@@ -1,0 +1,36 @@
+/* *****************************************************************************
+*  games/puzzleland/src/gameobjects/cspaceship.c                              *
+*  --------------------------------------------------------------------------- *
+*  Port of the original cspaceship.c - no dialect changes needed.             *
+***************************************************************************** */
+
+CSpaceShip* CSpaceShip_Create(void)
+{
+    CSpaceShip* Result = pd->system->realloc(NULL, sizeof(CSpaceShip));
+    Result->Image = loadImageAtPath("graphics/spaceship");
+    Result->X = -53;
+    Result->Y = 22;
+    return Result;
+}
+
+void CSpaceShip_Draw(CSpaceShip* spaceShip)
+{
+    pd->graphics->drawBitmap(spaceShip->Image, spaceShip->X, spaceShip->Y, kBitmapUnflipped);
+}
+
+void CSpaceShip_Move(CSpaceShip* spaceShip)
+{
+    if (spaceShip->X < 352)
+        spaceShip->X = spaceShip->X + 3;
+}
+
+int CSpaceShip_GetX(CSpaceShip* spaceShip)
+{
+    return spaceShip->X;
+}
+
+void CSpaceShip_destroy(CSpaceShip* spaceShip)
+{
+    pd->graphics->freeBitmap(spaceShip->Image);
+    pd->system->realloc(spaceShip, 0);
+}

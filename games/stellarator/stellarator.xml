@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Bifusion Playdate" version="1.0" />
+    <binary path="obj/stellarator.vbin" />
+    <textures>
+        <texture path="obj/images/Arrow.vtex" />
+        <texture path="obj/images/AtomHLa.vtex" />
+        <texture path="obj/images/AtomHLb.vtex" />
+        <texture path="obj/images/AtomHLc.vtex" />
+        <texture path="obj/images/Ball16.vtex" />
+        <texture path="obj/images/Ball2.vtex" />
+        <texture path="obj/images/Ball32.vtex" />
+        <texture path="obj/images/Ball4.vtex" />
+        <texture path="obj/images/Ball64.vtex" />
+        <texture path="obj/images/Ball8.vtex" />
+        <texture path="obj/images/Ball_Selected0.vtex" />
+        <texture path="obj/images/Ball_Selected1.vtex" />
+        <texture path="obj/images/Ball_Selected2.vtex" />
+        <texture path="obj/images/Explosion1.vtex" />
+        <texture path="obj/images/Explosion2.vtex" />
+        <texture path="obj/images/Explosion3.vtex" />
+        <texture path="obj/images/Explosion4.vtex" />
+        <texture path="obj/images/Explosion5.vtex" />
+        <texture path="obj/images/MarkerMenu.vtex" />
+        <texture path="obj/images/MenuBG.vtex" />
+        <texture path="obj/images/MenuFrame.vtex" />
+        <texture path="obj/images/RadLogo.vtex" />
+        <texture path="obj/images/Socket.vtex" />
+        <texture path="obj/images/StageBG.vtex" />
+        <texture path="obj/images/StageOveraly_Damage0.vtex" />
+        <texture path="obj/images/StageOveraly_Damage1.vtex" />
+        <texture path="obj/images/StageOveraly_Damage2.vtex" />
+        <texture path="obj/images/StageOveraly_Damage3.vtex" />
+        <texture path="obj/images/Title.vtex" />
+        <texture path="obj/fonts/font-full-circle.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/menuselect.vsnd" />
+        <sound path="obj/sounds/menuclick.vsnd" />
+        <sound path="obj/sounds/grabempty.vsnd" />
+        <sound path="obj/sounds/grabfull.vsnd" />
+        <sound path="obj/sounds/shoot.vsnd" />
+        <sound path="obj/sounds/mergefail.vsnd" />
+        <sound path="obj/sounds/mergedone.vsnd" />
+        <sound path="obj/sounds/gameover.vsnd" />
+        <sound path="obj/sounds/countdown3.vsnd" />
+        <sound path="obj/sounds/countdown2.vsnd" />
+        <sound path="obj/sounds/countdown1.vsnd" />
+    </sounds>
+</rom-definition>

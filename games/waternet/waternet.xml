@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Waternet Playdate" version="1.0" />
+    <binary path="obj/waternet.vbin" />
+    <textures>
+        <texture path="obj/images/blocktiles.vtex" />
+        <texture path="obj/images/blocktiles2.vtex" />
+        <texture path="obj/images/blocktiles3.vtex" />
+        <texture path="obj/images/blocktiles4.vtex" />
+        <texture path="obj/images/blocktiles5.vtex" />
+        <texture path="obj/images/blocktiles6.vtex" />
+        <texture path="obj/images/blocktiles7.vtex" />
+        <texture path="obj/images/blocktiles8.vtex" />
+        <texture path="obj/images/blocktiles9.vtex" />
+        <texture path="obj/images/blocktiles10.vtex" />
+        <texture path="obj/images/blocktiles11.vtex" />
+        <texture path="obj/images/blocktiles12.vtex" />
+        <texture path="obj/images/blocktiles13.vtex" />
+        <texture path="obj/images/blocktiles14.vtex" />
+        <texture path="obj/images/blocktiles15.vtex" />
+        <texture path="obj/images/blocktiles16.vtex" />
+        <texture path="obj/images/blocktiles17.vtex" />
+        <texture path="obj/images/blocktiles18.vtex" />
+        <texture path="obj/images/blocktiles19.vtex" />
+        <texture path="obj/images/blocktiles20.vtex" />
+        <texture path="obj/images/blocktiles21.vtex" />
+        <texture path="obj/images/blocktiles22.vtex" />
+        <texture path="obj/images/blocktiles23.vtex" />
+        <texture path="obj/images/blocktiles24.vtex" />
+        <texture path="obj/images/selectortiles.vtex" />
+        <texture path="obj/images/congratstiles.vtex" />
+        <texture path="obj/images/titlescreen.vtex" />
+        <texture path="obj/images/congratsscreen.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/gamemove.vsnd" />
+        <sound path="obj/sounds/error.vsnd" />
+        <sound path="obj/sounds/menuselect.vsnd" />
+        <sound path="obj/sounds/menuback.vsnd" />
+        <sound path="obj/sounds/gameaction.vsnd" />
+        <sound path="obj/sounds/menuacknowledge.vsnd" />
+        <sound path="obj/sounds/mus_title.vsnd" />
+        <sound path="obj/sounds/mus_leveldone.vsnd" />
+        <sound path="obj/sounds/mus_levelscleared.vsnd" />
+        <sound path="obj/sounds/mus_game.vsnd" />
+    </sounds>
+</rom-definition>

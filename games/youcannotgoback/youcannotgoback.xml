@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="You Cannot Go Back Playdate" version="1.0" />
+    <binary path="obj/youcannotgoback.vbin" />
+    <textures>
+        <texture path="obj/images/spritesheet.vtex" />
+        <texture path="obj/images/floorArrow.vtex" />
+        <texture path="obj/images/clack.vtex" />
+        <texture path="obj/images/player.vtex" />
+        <texture path="obj/images/gameover.vtex" />
+        <texture path="obj/images/saw_a.vtex" />
+        <texture path="obj/images/saw_b.vtex" />
+        <texture path="obj/images/treasure_banner.vtex" />
+        <texture path="obj/images/border_left.vtex" />
+        <texture path="obj/images/border_right.vtex" />
+        <texture path="obj/images/bomb0.vtex" />
+        <texture path="obj/images/bomb1.vtex" />
+        <texture path="obj/images/bomb2.vtex" />
+        <texture path="obj/images/explosion.vtex" />
+        <texture path="obj/images/spear.vtex" />
+        <texture path="obj/images/rotate.vtex" />
+        <texture path="obj/images/hole.vtex" />
+        <texture path="obj/images/target.vtex" />
+        <texture path="obj/images/ball.vtex" />
+        <texture path="obj/images/danger.vtex" />
+        <texture path="obj/images/parchment.vtex" />
+        <texture path="obj/images/wheel_frame.vtex" />
+        <texture path="obj/images/wheel_inner0.vtex" />
+        <texture path="obj/images/wheel_inner1.vtex" />
+        <texture path="obj/images/wheel_inner2.vtex" />
+        <texture path="obj/images/ycgb.vtex" />
+        <texture path="obj/fonts/font-Bitmore-Medieval-Bold.vtex" />
+        <texture path="obj/fonts/Roobert-9-Mono-Condensed.vtex" />
+        <texture path="obj/fonts/greek-ascii.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/8bitDungeonLevel.vsnd" />
+        <sound path="obj/sounds/8bitDungeonBoss.vsnd" />
+        <sound path="obj/sounds/explosion02.vsnd" />
+        <sound path="obj/sounds/open01.vsnd" />
+        <sound path="obj/sounds/jinglelose01.vsnd" />
+        <sound path="obj/sounds/jinglewin01.vsnd" />
+        <sound path="obj/sounds/jump00.vsnd" />
+        <sound path="obj/sounds/jump03.vsnd" />
+        <sound path="obj/sounds/jump01.vsnd" />
+        <sound path="obj/sounds/jump03mod.vsnd" />
+        <sound path="obj/sounds/menunavigate00.vsnd" />
+        <sound path="obj/sounds/menunavigate02.vsnd" />
+        <sound path="obj/sounds/herodeath00.vsnd" />
+        <sound path="obj/sounds/pickup03.vsnd" />
+        <sound path="obj/sounds/pickup02.vsnd" />
+        <sound path="obj/sounds/explosion03.vsnd" />
+        <sound path="obj/sounds/password.vsnd" />
+        <sound path="obj/sounds/hit02.vsnd" />
+        <sound path="obj/sounds/fuse.vsnd" />
+        <sound path="obj/sounds/buzzsaw.vsnd" />
+        <sound path="obj/sounds/walkdownstairs.vsnd" />
+        <sound path="obj/sounds/collectpoint02.vsnd" />
+        <sound path="obj/sounds/menunavigate03.vsnd" />
+        <sound path="obj/sounds/bell.vsnd" />
+        <sound path="obj/sounds/no.vsnd" />
+        <sound path="obj/sounds/footstep1.vsnd" />
+        <sound path="obj/sounds/footstep2.vsnd" />
+        <sound path="obj/sounds/footstep3.vsnd" />
+        <sound path="obj/sounds/footstep4.vsnd" />
+    </sounds>
+</rom-definition>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Znax Playdate" version="1.0" />
+    <binary path="obj/znax.vbin" />
+    <textures>
+        <texture path="obj/images/timeover.vtex" />
+        <texture path="obj/images/highscores.vtex" />
+        <texture path="obj/images/background.vtex" />
+        <texture path="obj/images/ready.vtex" />
+        <texture path="obj/images/go.vtex" />
+        <texture path="obj/images/intro1.vtex" />
+        <texture path="obj/images/intro2.vtex" />
+        <texture path="obj/images/titlescreen.vtex" />
+        <texture path="obj/images/credits.vtex" />
+        <texture path="obj/images/cursor.vtex" />
+        <texture path="obj/images/play1.vtex" />
+        <texture path="obj/images/play2.vtex" />
+        <texture path="obj/images/highscores1.vtex" />
+        <texture path="obj/images/highscores2.vtex" />
+        <texture path="obj/images/credits1.vtex" />
+        <texture path="obj/images/credits2.vtex" />
+        <texture path="obj/images/selectgame.vtex" />
+        <texture path="obj/images/fixedtimer1.vtex" />
+        <texture path="obj/images/fixedtimer2.vtex" />
+        <texture path="obj/images/relativetimer1.vtex" />
+        <texture path="obj/images/relativetimer2.vtex" />
+        <texture path="obj/images/blocks.vtex" />
+        <texture path="obj/fonts/Roobert-10-Bold.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sound/blockselect.vsnd" />
+        <sound path="obj/sound/delete.vsnd" />
+        <sound path="obj/sound/error.vsnd" />
+        <sound path="obj/sound/fiveminute.vsnd" />
+        <sound path="obj/sound/menu.vsnd" />
+        <sound path="obj/sound/one.vsnd" />
+        <sound path="obj/sound/oneminute.vsnd" />
+        <sound path="obj/sound/readygo.vsnd" />
+        <sound path="obj/sound/select.vsnd" />
+        <sound path="obj/sound/three.vsnd" />
+        <sound path="obj/sound/timeover.vsnd" />
+        <sound path="obj/sound/two.vsnd" />
+        <sound path="obj/sound/welcome.vsnd" />
+        <sound path="obj/music/title.vsnd" />
+    </sounds>
+</rom-definition>

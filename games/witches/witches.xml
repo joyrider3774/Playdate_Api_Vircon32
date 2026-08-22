@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Witches Playdate" version="1.0" />
+    <binary path="obj/witches.vbin" />
+    <textures>
+        <texture path="obj/images/aim.vtex" />
+        <texture path="obj/images/back.vtex" />
+        <texture path="obj/images/cat.vtex" />
+        <texture path="obj/images/crystal.vtex" />
+        <texture path="obj/images/fade.vtex" />
+        <texture path="obj/images/logo.vtex" />
+        <texture path="obj/images/magic.vtex" />
+        <texture path="obj/images/notice.vtex" />
+        <texture path="obj/images/rival.vtex" />
+        <texture path="obj/images/status.vtex" />
+        <texture path="obj/images/you.vtex" />
+        <texture path="obj/fonts/font-0.vtex" />
+        <texture path="obj/fonts/font-game.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/bgm.vsnd" />
+        <sound path="obj/sounds/cat.vsnd" />
+        <sound path="obj/sounds/hit.vsnd" />
+        <sound path="obj/sounds/jump.vsnd" />
+        <sound path="obj/sounds/lose.vsnd" />
+        <sound path="obj/sounds/null.vsnd" />
+        <sound path="obj/sounds/pi.vsnd" />
+        <sound path="obj/sounds/pipo.vsnd" />
+        <sound path="obj/sounds/po.vsnd" />
+        <sound path="obj/sounds/win.vsnd" />
+    </sounds>
+</rom-definition>

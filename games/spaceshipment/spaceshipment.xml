@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Spaceshipment Playdate" version="1.0" />
+    <binary path="obj/spaceshipment.vbin" />
+    <textures>
+        <texture path="obj/images/locked.vtex" />
+        <texture path="obj/images/locked_selected.vtex" />
+        <texture path="obj/images/mothership.vtex" />
+        <texture path="obj/images/player.vtex" />
+        <texture path="obj/images/speedometer.vtex" />
+        <texture path="obj/images/title.vtex" />
+        <texture path="obj/images/2x_speed_hint.vtex" />
+        <texture path="obj/images/aim_indicator.vtex" />
+        <texture path="obj/images/alert_died.vtex" />
+        <texture path="obj/images/alert_won.vtex" />
+        <texture path="obj/images/hint_restart.vtex" />
+        <texture path="obj/images/star0.vtex" />
+        <texture path="obj/images/star1.vtex" />
+        <texture path="obj/images/star2.vtex" />
+        <texture path="obj/images/star3.vtex" />
+        <texture path="obj/images/flyby_ufo.vtex" />
+        <texture path="obj/images/flyby_ufo2.vtex" />
+        <texture path="obj/images/flyby_rocket.vtex" />
+        <texture path="obj/images/flyby_rock.vtex" />
+        <texture path="obj/images/flyby_satellite.vtex" />
+        <texture path="obj/images/flyby_package.vtex" />
+        <texture path="obj/images/aim_mode.vtex" />
+        <texture path="obj/images/planet_180.vtex" />
+        <texture path="obj/images/planet_300.vtex" />
+        <texture path="obj/images/planet_400.vtex" />
+        <texture path="obj/images/planet_600.vtex" />
+        <texture path="obj/images/planet_900.vtex" />
+        <texture path="obj/images/planet_1200.vtex" />
+        <texture path="obj/images/planet_1800.vtex" />
+        <texture path="obj/images/planet_4800.vtex" />
+        <texture path="obj/images/levelbg_png_24.vtex" />
+        <texture path="obj/images/levelbg_png_25.vtex" />
+        <texture path="obj/images/levelbg_png_31.vtex" />
+        <texture path="obj/images/levelbg_png_48.vtex" />
+        <texture path="obj/images/levelbg_rok_10.vtex" />
+        <texture path="obj/images/levelbg_rok_12.vtex" />
+        <texture path="obj/images/levelbg_rok_13.vtex" />
+        <texture path="obj/images/levelbg_rok_16.vtex" />
+        <texture path="obj/images/levelbg_rok_19.vtex" />
+        <texture path="obj/images/levelbg_rok_20.vtex" />
+        <texture path="obj/images/levelbg_rok_26.vtex" />
+        <texture path="obj/images/levelbg_rok_28.vtex" />
+        <texture path="obj/images/levelbg_rok_30.vtex" />
+        <texture path="obj/images/levelbg_rok_32.vtex" />
+        <texture path="obj/images/levelbg_rok_33.vtex" />
+        <texture path="obj/images/levelbg_rok_35.vtex" />
+        <texture path="obj/images/levelbg_rok_41.vtex" />
+        <texture path="obj/images/levelbg_rok_42.vtex" />
+        <texture path="obj/images/levelbg_rok_43.vtex" />
+        <texture path="obj/images/levelbg_rok_44.vtex" />
+        <texture path="obj/images/levelbg_rok_45.vtex" />
+        <texture path="obj/images/levelbg_rok_46.vtex" />
+        <texture path="obj/images/levelbg_rok_49.vtex" />
+        <texture path="obj/fonts/full-circle.vtex" />
+        <texture path="obj/fonts/full-circle-2x.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/ui_click.vsnd" />
+        <sound path="obj/sounds/launch.vsnd" />
+        <sound path="obj/sounds/level_complete.vsnd" />
+        <sound path="obj/sounds/explode.vsnd" />
+        <sound path="obj/sounds/rocket.vsnd" />
+        <sound path="obj/sounds/blip.vsnd" />
+    </sounds>
+</rom-definition>

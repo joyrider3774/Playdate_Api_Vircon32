@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Blockdude Playdate" version="1.0" />
+    <binary path="obj/blockdude.vbin" />
+    <textures>
+        <texture path="obj/graphics/floor.vtex" />
+        <texture path="obj/graphics/player.vtex" />
+        <texture path="obj/graphics/box.vtex" />
+        <texture path="obj/graphics/empty.vtex" />
+        <texture path="obj/graphics/door.vtex" />
+        <texture path="obj/graphics/floorleft.vtex" />
+        <texture path="obj/graphics/floorright.vtex" />
+        <texture path="obj/graphics/earthgrassright.vtex" />
+        <texture path="obj/graphics/earthgrassleft.vtex" />
+        <texture path="obj/graphics/earthleft.vtex" />
+        <texture path="obj/graphics/earthright.vtex" />
+        <texture path="obj/graphics/earthmiddle.vtex" />
+        <texture path="obj/graphics/floatingfloor.vtex" />
+        <texture path="obj/graphics/floatingfloorleft.vtex" />
+        <texture path="obj/graphics/floatingfloorright.vtex" />
+        <texture path="obj/graphics/floatingfloormiddle.vtex" />
+        <texture path="obj/graphics/tower.vtex" />
+        <texture path="obj/graphics/starttower.vtex" />
+        <texture path="obj/graphics/towershaft.vtex" />
+        <texture path="obj/graphics/roof1.vtex" />
+        <texture path="obj/graphics/roof2.vtex" />
+        <texture path="obj/graphics/roofcornerleft.vtex" />
+        <texture path="obj/graphics/roofcornerright.vtex" />
+        <texture path="obj/graphics/roofdownright.vtex" />
+        <texture path="obj/graphics/roofdownleft.vtex" />
+        <texture path="obj/graphics/roofcornerboth.vtex" />
+        <texture path="obj/graphics/intro1.vtex" />
+        <texture path="obj/graphics/intro2.vtex" />
+        <texture path="obj/graphics/intro3.vtex" />
+        <texture path="obj/graphics/intro4.vtex" />
+        <texture path="obj/graphics/titlescreen.vtex" />
+        <texture path="obj/fonts/Nano.vtex" />
+        <texture path="obj/fonts/Mini.vtex" />
+        <texture path="obj/fonts/Mini2X.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sound/stageend.vsnd" />
+        <sound path="obj/sound/select.vsnd" />
+        <sound path="obj/sound/menu.vsnd" />
+        <sound path="obj/sound/back.vsnd" />
+        <sound path="obj/sound/pickup.vsnd" />
+        <sound path="obj/sound/drop.vsnd" />
+        <sound path="obj/sound/jump.vsnd" />
+        <sound path="obj/sound/walk.vsnd" />
+        <sound path="obj/sound/fall.vsnd" />
+        <sound path="obj/music/title.vsnd" />
+    </sounds>
+</rom-definition>

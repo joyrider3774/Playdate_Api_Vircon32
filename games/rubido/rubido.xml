@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Rubido Playdate" version="1.0" />
+    <binary path="obj/rubido.vbin" />
+    <textures>
+        <texture path="obj/graphics/background.vtex" />
+        <texture path="obj/graphics/peg.vtex" />
+        <texture path="obj/graphics/infoveryeasy.vtex" />
+        <texture path="obj/graphics/infoeasy.vtex" />
+        <texture path="obj/graphics/infohard.vtex" />
+        <texture path="obj/graphics/infoveryhard.vtex" />
+        <texture path="obj/graphics/veryeasy1.vtex" />
+        <texture path="obj/graphics/easy1.vtex" />
+        <texture path="obj/graphics/hard1.vtex" />
+        <texture path="obj/graphics/veryhard1.vtex" />
+        <texture path="obj/graphics/credits.vtex" />
+        <texture path="obj/graphics/titlescreen.vtex" />
+        <texture path="obj/graphics/newgame1.vtex" />
+        <texture path="obj/graphics/newgame2.vtex" />
+        <texture path="obj/graphics/credits1.vtex" />
+        <texture path="obj/graphics/credits2.vtex" />
+        <texture path="obj/fonts/Asheville-Sans-14-Bold.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/select.vsnd" />
+        <sound path="obj/sounds/good.vsnd" />
+        <sound path="obj/sounds/wrong.vsnd" />
+        <sound path="obj/sounds/start.vsnd" />
+        <sound path="obj/sounds/winner.vsnd" />
+        <sound path="obj/sounds/loser.vsnd" />
+        <sound path="obj/music/rubido.vsnd" />
+    </sounds>
+</rom-definition>

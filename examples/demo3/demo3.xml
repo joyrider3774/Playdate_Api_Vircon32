@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="PD-Vircon32 Demo3" version="1.0" />
+    <binary path="obj/demo3.vbin" />
+    <textures>
+        <texture path="obj/icon.vtex" />
+        <texture path="obj/frames.vtex" />
+        <texture path="obj/minisans.vtex" />
+    </textures>
+    <sounds />
+</rom-definition>

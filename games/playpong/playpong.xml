@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="PlayPong Playdate" version="1.0" />
+    <binary path="obj/playpong.vbin" />
+    <textures>
+        <texture path="obj/graphics/ngine.vtex" />
+        <texture path="obj/graphics/nightfoxandco.vtex" />
+        <texture path="obj/graphics/title_bg.vtex" />
+        <texture path="obj/graphics/title_players.vtex" />
+        <texture path="obj/graphics/title_points.vtex" />
+        <texture path="obj/graphics/title_credits.vtex" />
+        <texture path="obj/graphics/background.vtex" />
+        <texture path="obj/graphics/msg_left_wins.vtex" />
+        <texture path="obj/graphics/msg_right_wins.vtex" />
+        <texture path="obj/graphics/cursor.vtex" />
+        <texture path="obj/graphics/paddle.vtex" />
+        <texture path="obj/graphics/ball.vtex" />
+        <texture path="obj/graphics/n0.vtex" />
+        <texture path="obj/graphics/n1.vtex" />
+        <texture path="obj/graphics/n2.vtex" />
+        <texture path="obj/graphics/n3.vtex" />
+        <texture path="obj/graphics/n4.vtex" />
+        <texture path="obj/graphics/n5.vtex" />
+        <texture path="obj/graphics/n6.vtex" />
+        <texture path="obj/graphics/n7.vtex" />
+        <texture path="obj/graphics/n8.vtex" />
+        <texture path="obj/graphics/n9.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/ngine_voice.vsnd" />
+        <sound path="obj/sounds/menu_select.vsnd" />
+        <sound path="obj/sounds/menu_ok.vsnd" />
+        <sound path="obj/sounds/play_pong_voice.vsnd" />
+        <sound path="obj/sounds/paddle_hit.vsnd" />
+        <sound path="obj/sounds/ball_hit.vsnd" />
+        <sound path="obj/sounds/game_point.vsnd" />
+        <sound path="obj/sounds/player_left_wins.vsnd" />
+        <sound path="obj/sounds/player_right_wins.vsnd" />
+        <sound path="obj/music/menu.vsnd" />
+        <sound path="obj/music/game.vsnd" />
+    </sounds>
+</rom-definition>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Puzzle Land Playdate" version="1.0" />
+    <binary path="obj/puzzleland.vbin" />
+    <textures>
+        <texture path="obj/graphics/betweenstage.vtex" />
+        <texture path="obj/graphics/betweenstagelevel1.vtex" />
+        <texture path="obj/graphics/blockactiveimage.vtex" />
+        <texture path="obj/graphics/blockimage.vtex" />
+        <texture path="obj/graphics/border1.vtex" />
+        <texture path="obj/graphics/border2.vtex" />
+        <texture path="obj/graphics/border3.vtex" />
+        <texture path="obj/graphics/border4.vtex" />
+        <texture path="obj/graphics/border5.vtex" />
+        <texture path="obj/graphics/border6.vtex" />
+        <texture path="obj/graphics/border7.vtex" />
+        <texture path="obj/graphics/bridge.vtex" />
+        <texture path="obj/graphics/bridge-frames.vtex" />
+        <texture path="obj/graphics/hand.vtex" />
+        <texture path="obj/graphics/intro.vtex" />
+        <texture path="obj/graphics/oldman.vtex" />
+        <texture path="obj/graphics/optionsselect.vtex" />
+        <texture path="obj/graphics/paper.vtex" />
+        <texture path="obj/graphics/roombackground.vtex" />
+        <texture path="obj/graphics/ryf-cloud.vtex" />
+        <texture path="obj/graphics/ryf-fairy.vtex" />
+        <texture path="obj/graphics/ryf-player.vtex" />
+        <texture path="obj/graphics/ryf-shadow.vtex" />
+        <texture path="obj/graphics/ryf-smallcloud.vtex" />
+        <texture path="obj/graphics/select.vtex" />
+        <texture path="obj/graphics/spaceship.vtex" />
+        <texture path="obj/graphics/stageblock1.vtex" />
+        <texture path="obj/graphics/stageblock2.vtex" />
+        <texture path="obj/graphics/stageblock3.vtex" />
+        <texture path="obj/graphics/stageblock4.vtex" />
+        <texture path="obj/graphics/stageblock5.vtex" />
+        <texture path="obj/graphics/stageblock6.vtex" />
+        <texture path="obj/graphics/stageblock7.vtex" />
+        <texture path="obj/graphics/stageblock8.vtex" />
+        <texture path="obj/graphics/stageblock9.vtex" />
+        <texture path="obj/graphics/stageblock10.vtex" />
+        <texture path="obj/graphics/stageclearkader.vtex" />
+        <texture path="obj/graphics/title.vtex" />
+        <texture path="obj/graphics/titleselector.vtex" />
+        <texture path="obj/fonts/Asheville-Sans-14-Bold.vtex" />
+        <texture path="obj/fonts/MiniSans-table.vtex" />
+        <texture path="obj/fonts/MiniSans2X-table.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/bridge.vsnd" />
+        <sound path="obj/sounds/drop.vsnd" />
+        <sound path="obj/sounds/elf.vsnd" />
+        <sound path="obj/sounds/error.vsnd" />
+        <sound path="obj/sounds/menu.vsnd" />
+        <sound path="obj/sounds/pickup.vsnd" />
+        <sound path="obj/sounds/rotate.vsnd" />
+        <sound path="obj/sounds/select.vsnd" />
+        <sound path="obj/sounds/stageend.vsnd" />
+        <sound path="obj/sounds/text.vsnd" />
+        <sound path="obj/music/game1.vsnd" />
+        <sound path="obj/music/game2.vsnd" />
+        <sound path="obj/music/oldman.vsnd" />
+        <sound path="obj/music/stage.vsnd" />
+        <sound path="obj/music/title.vsnd" />
+    </sounds>
+</rom-definition>

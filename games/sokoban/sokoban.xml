@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Playdoban Playdate" version="1.0" />
+    <binary path="obj/sokoban.vbin" />
+    <textures>
+        <texture path="obj/graphics/floor.vtex" />
+        <texture path="obj/graphics/wall.vtex" />
+        <texture path="obj/graphics/spot.vtex" />
+        <texture path="obj/graphics/empty.vtex" />
+        <texture path="obj/graphics/background.vtex" />
+        <texture path="obj/graphics/titlescreen.vtex" />
+        <texture path="obj/graphics/player.vtex" />
+        <texture path="obj/graphics/box.vtex" />
+        <texture path="obj/fonts/Roboto-Black-12.vtex" />
+        <texture path="obj/fonts/Roboto-Black-16.vtex" />
+        <texture path="obj/fonts/Roboto-Black-24.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sound/stageend.vsnd" />
+        <sound path="obj/sound/error.vsnd" />
+        <sound path="obj/sound/select.vsnd" />
+        <sound path="obj/sound/menu.vsnd" />
+        <sound path="obj/sound/back.vsnd" />
+        <sound path="obj/sound/move.vsnd" />
+        <sound path="obj/music/title.vsnd" />
+        <sound path="obj/music/041415calmbgm.vsnd" />
+        <sound path="obj/music/periwinkle.vsnd" />
+        <sound path="obj/music/Puzzle_Game_3.vsnd" />
+    </sounds>
+</rom-definition>

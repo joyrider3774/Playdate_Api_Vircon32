@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Blips Playdate" version="1.0" />
+    <binary path="obj/blips.vbin" />
+    <textures>
+        <texture path="obj/graphics/background.vtex" />
+        <texture path="obj/graphics/titlescreen.vtex" />
+        <texture path="obj/graphics/instructions.vtex" />
+        <texture path="obj/graphics/intro1.vtex" />
+        <texture path="obj/graphics/intro2.vtex" />
+        <texture path="obj/graphics/intro3.vtex" />
+        <texture path="obj/graphics/floor.vtex" />
+        <texture path="obj/graphics/bomb.vtex" />
+        <texture path="obj/graphics/diamond.vtex" />
+        <texture path="obj/graphics/empty.vtex" />
+        <texture path="obj/graphics/player.vtex" />
+        <texture path="obj/graphics/player2.vtex" />
+        <texture path="obj/graphics/box.vtex" />
+        <texture path="obj/graphics/wall.vtex" />
+        <texture path="obj/graphics/explosion.vtex" />
+        <texture path="obj/fonts/Roboto-Black-12.vtex" />
+        <texture path="obj/fonts/Roboto-Black-16.vtex" />
+        <texture path="obj/fonts/Roboto-Black-24.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sound/stageend.vsnd" />
+        <sound path="obj/sound/error.vsnd" />
+        <sound path="obj/sound/select.vsnd" />
+        <sound path="obj/sound/menu.vsnd" />
+        <sound path="obj/sound/back.vsnd" />
+        <sound path="obj/sound/move.vsnd" />
+        <sound path="obj/sound/explode.vsnd" />
+        <sound path="obj/sound/collect.vsnd" />
+        <sound path="obj/music/title.vsnd" />
+    </sounds>
+</rom-definition>

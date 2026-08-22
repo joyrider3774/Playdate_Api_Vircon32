@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Formula 1 Playdate" version="1.0" />
+    <binary path="obj/formula1.vbin" />
+    <textures>
+        <texture path="obj/graphics/background.vtex" />
+        <texture path="obj/graphics/bigfont.vtex" />
+        <texture path="obj/graphics/lcdfont.vtex" />
+        <texture path="obj/graphics/enemy.vtex" />
+        <texture path="obj/graphics/player.vtex" />
+    </textures>
+    <sounds>
+        <sound path="obj/sounds/tick.vsnd" />
+        <sound path="obj/sounds/crash.vsnd" />
+    </sounds>
+</rom-definition>

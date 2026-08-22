@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Bunnymark Playdate" version="1.0" />
+    <binary path="obj/bunnymark.vbin" />
+    <textures>
+        <texture path="obj/images/wabbit_alpha.vtex" />
+        <texture path="obj/fonts/Asheville-Sans-14-Light.vtex" />
+    </textures>
+    <sounds>
+    </sounds>
+</rom-definition>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rom-definition version="1.0">
+    <rom type="cartridge" title="Death Star Shooter Playdate" version="1.0" />
+    <binary path="obj/deathstarshooter.vbin" />
+    <textures>
+        <texture path="obj/images/welcome.vtex" />
+        <texture path="obj/images/useTheCrank.vtex" />
+        <texture path="obj/images/deathStar.vtex" />
+        <texture path="obj/images/ships.vtex" />
+        <texture path="obj/fonts/Asheville-Sans-14-Bold.vtex" />
+        <texture path="obj/fonts/Nontendo-Bold-2x.vtex" />
+    </textures>
+    <sounds />
+</rom-definition>
