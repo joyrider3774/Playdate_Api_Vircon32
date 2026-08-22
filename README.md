@@ -50,7 +50,7 @@ original author, as noted in the table below.
 | Playing With Blocks | [tylerhannan](https://github.com/tylerhannan) | [playing-with-blocks](https://github.com/tylerhannan/playing-with-blocks) |
 | PlayPong | [NightFox-CR](https://github.com/NightFox-CR) | [PlayPong](https://github.com/NightFox-CR/PlayPong) |
 | Puzzle Land | [joyrider3774](https://github.com/joyrider3774) | [puzzleland_playdate](https://github.com/joyrider3774/puzzleland_playdate) |
-| RetroTime | [joyrider3774](https://github.com/joyrider3774) | [RetroTime](https://github.com/joyrider3774/RetroTime) |
+| RetroTime | [joyrider3774](https://github.com/joyrider3774) | [retrotime_playdate](https://github.com/joyrider3774/retrotime_playdate) |
 | Rubido | [joyrider3774](https://github.com/joyrider3774) | [rubido_playdate](https://github.com/joyrider3774/rubido_playdate) |
 | Sokoban (Playdoban) | [joyrider3774](https://github.com/joyrider3774) | [sokoban_playdate](https://github.com/joyrider3774/sokoban_playdate) |
 | Spaceshipment | [renpenguin](https://github.com/renpenguin) | [Spaceshipment](https://github.com/renpenguin/Spaceshipment) |
