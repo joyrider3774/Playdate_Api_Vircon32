@@ -12,6 +12,9 @@ filesystem, and other limits documented in `VIRCON32_C_DIALECT.md`).
 games ported on top of this shim to prove it against real-world source, not
 just synthetic demos.
 
+The shim and every game port in this project were built with the help of
+[Claude](https://claude.ai/).
+
 ## License
 
 This project (the shim itself, its examples, probes, and porting tools) is
