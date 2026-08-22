@@ -45,21 +45,21 @@ original author, as noted in the table below.
 | Bunnymark | [Timofffee](https://github.com/Timofffee) | [bunnymark-playdate](https://github.com/Timofffee/bunnymark-playdate) |
 | Death Star Shooter | [Darkusagi99](https://github.com/Darkusagi99) | [deathStarShooter](https://github.com/Darkusagi99/deathStarShooter) |
 | Formula 1 Game & Watch | [joyrider3774](https://github.com/joyrider3774) | [formula1_playdate](https://github.com/joyrider3774/formula1_playdate) |
-| KaesuGaesu | [so-raseene](https://github.com/so-raseene) | [Playdate_KaesuGaesu](https://github.com/so-raseene/Playdate_KaesuGaesu) |
+| KaesuGaesu | [raseene](https://github.com/raseene) | [Playdate_KaesuGaesu](https://github.com/raseene/Playdate_KaesuGaesu) |
 | pdxlander | [cofinalsubnets](https://github.com/cofinalsubnets) | [pdxlander](https://github.com/cofinalsubnets/pdxlander) |
-| Playing With Blocks | [tylerhannan](https://github.com/tylerhannan) | [playing-with-blocks](https://github.com/tylerhannan/playing-with-blocks) |
-| PlayPong | [NightFox-CR](https://github.com/NightFox-CR) | [PlayPong](https://github.com/NightFox-CR/PlayPong) |
+| Playing With Blocks | [cwmiller](https://github.com/cwmiller) | [playing-with-blocks](https://github.com/cwmiller/playing-with-blocks) |
+| PlayPong | [knightfox75](https://github.com/knightfox75) | [PlayPong](https://github.com/knightfox75/PlayPong) |
 | Puzzle Land | [joyrider3774](https://github.com/joyrider3774) | [puzzleland_playdate](https://github.com/joyrider3774/puzzleland_playdate) |
 | RetroTime | [joyrider3774](https://github.com/joyrider3774) | [retrotime_playdate](https://github.com/joyrider3774/retrotime_playdate) |
 | Rubido | [joyrider3774](https://github.com/joyrider3774) | [rubido_playdate](https://github.com/joyrider3774/rubido_playdate) |
 | Sokoban (Playdoban) | [joyrider3774](https://github.com/joyrider3774) | [sokoban_playdate](https://github.com/joyrider3774/sokoban_playdate) |
 | Spaceshipment | [renpenguin](https://github.com/renpenguin) | [Spaceshipment](https://github.com/renpenguin/Spaceshipment) |
-| Stellarator (Bifusion) | [HegodiGames](https://github.com/HegodiGames) | [Playdate-Stellarator](https://github.com/HegodiGames/Playdate-Stellarator) |
+| Stellarator (Bifusion) | [Hegodi](https://github.com/Hegodi) | [Playdate-Stellarator](https://github.com/Hegodi/Playdate-Stellarator) |
 | Waternet | [joyrider3774](https://github.com/joyrider3774) | [waternet_playdate](https://github.com/joyrider3774/waternet_playdate) |
 | Witches | [CoBinee](https://github.com/CoBinee) | [witches-playdate](https://github.com/CoBinee/witches-playdate) |
 | Worm | [joyrider3774](https://github.com/joyrider3774) | [worm_playdate](https://github.com/joyrider3774/worm_playdate) |
 | You Cannot Go Back | [Tim Martin](https://github.com/timboe) | [YouCannotGoBack](https://github.com/timboe/YouCannotGoBack) |
-| Znax | [joyrider3774](https://github.com/joyrider3774) | [Znax](https://github.com/joyrider3774/Znax) |
+| Znax | [joyrider3774](https://github.com/joyrider3774) | [znax_playdate](https://github.com/joyrider3774/znax_playdate) |
 
 ## Controls
 
